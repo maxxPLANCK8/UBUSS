@@ -1,0 +1,13 @@
+node_modules
+.turbo
+.next
+dist
+.expo
+.vercel
+*.log
+*.tsbuildinfo
+.env
+.env.local
+apps/web/.env.local
+apps/driver/.env
+apps/web/*verification*.png
